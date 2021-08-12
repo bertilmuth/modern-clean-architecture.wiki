@@ -18,7 +18,7 @@ class TodoListGetRequestExample {
 		this.behavior = behavior;
 	}
 
-	@GetMapping("${behavior.endpoint}")
+	@GetMapping("/todolist/tasks")
 	public Object listTasks(@RequestParam UUID todoListUuid) {
 		// 2. Create the request object
 		final ListTasksRequest request = new ListTasksRequest(todoListUuid);
